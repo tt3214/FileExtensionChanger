@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>FileExtensionChanger</AssemblyName>
+    <RootNamespace>FileExtensionChanger</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>File Extension Changer</Product>
+    <Description>Changes file extensions for many files at once, with a live preview and one-click undo.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>

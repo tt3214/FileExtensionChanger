@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Dependency-free test runner for File Extension Changer. Compiles the app's Core
+    source files directly (no UI), so no test framework packages are needed.
+      Unit tests (they create and delete their own temp folders): dotnet run -c Release
+      Plus real-file checks of the in-use detection:               dotnet run -c Release, add the argument live-flag for real sharing checks
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>FileExtensionChanger.Tests</RootNamespace>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\source\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
